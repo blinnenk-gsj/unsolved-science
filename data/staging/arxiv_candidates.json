@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-31T11:48:14Z",
+  "window_hours": 48,
+  "categories": [
+    "cs.DS",
+    "cs.LO",
+    "math.CO",
+    "quant-ph",
+    "q-bio.QM",
+    "cond-mat.mtrl-sci"
+  ],
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "max_candidates": 10,
+  "stats": {
+    "fetched": 100,
+    "signal_matched": 48,
+    "extracted": 25,
+    "deduplicated": 0,
+    "staged": 10
+  },
+  "candidates": [
+    {
+      "paper_id": "2612.48870",
+      "title": "A $(1-1/e-\\varepsilon)$ Approximation for Submodular Maximin Shares in Large Populations",
+      "authors": [
+        "Yixiong Gao",
+        "Chenyang Xu",
+        "Ruilong Zhang"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "This lower bound holds even for $k$ identical agents, for whom an exact MMS allocation always exists.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case, lower bound guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48870",
+      "primary_category": "cs.GT",
+      "published": "2026-12-30T17:01:39Z",
+      "signal_score": 1.0,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "lower bound",
+        "exact",
+        "threshold",
+        "approximation"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2433
+    },
+    {
+      "paper_id": "2612.49093",
+      "title": "Exact Weighted Minimum Cut in Three Passes",
+      "authors": [
+        "Bojun Liu",
+        "S. Clif Liu",
+        "Shuaibo Yang"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "With high probability, our algorithm uses \\widetilde{O}(n) bits, runs in total time \\widetilde{O}(M+n), has polylogarithmic worst-case update time, and outputs the minimum cut value together with a compact cactus representation of all minimum cuts.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case, lower bound guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.49093",
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T18:44:16Z",
+      "signal_score": 1.0,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "lower bound",
+        "necessary and sufficient",
+        "exact"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2236
+    },
+    {
+      "paper_id": "2612.49104",
+      "title": "Optimal Time-Space Tradeoffs for Dynamic Dictionaries and the Limits of Randomization",
+      "authors": [
+        "Mingmou Liu"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We achieve $O(\\log\\log n)$ worst-case time per operation, matching the known amortized lower bound.",
+      "implicit_invariant": "The stated bound, algorithm, worst-case, tight guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.49104",
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T18:47:25Z",
+      "signal_score": 0.98,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "worst-case",
+        "tight",
+        "lower bound",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2828
+    },
+    {
+      "paper_id": "2612.48857",
+      "title": "Refuting the Strong SetIntersection Conjecture",
+      "authors": [
+        "Brandon Smith"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "We refute the Strong SetIntersection Conjecture, which asserts that any data structure supporting intersection reporting in time $O(T+p)$ requires $\\widetildeΩ(N^2/T)$ space, where $N$ is the total size of the input sets and $p$ is the size of the reported intersection.",
+      "implicit_invariant": "The claimed bound, conjecture, worst-case, exact theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48857",
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T16:56:43Z",
+      "signal_score": 0.84,
+      "matched_signals": [
+        "bound",
+        "conjecture",
+        "worst-case",
+        "exact"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2902
+    },
+    {
+      "paper_id": "2612.48966",
+      "title": "Testing and Estimating the Maximum Influence of Boolean Functions",
+      "authors": [
+        "Yiqiao Bao",
+        "Anindya De",
+        "Sampath Kannan"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "Thus, for constant $η<1$, the lower bound is tight up to constant factors.",
+      "implicit_invariant": "The stated bound, algorithm, tight, lower bound guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48966",
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T17:48:51Z",
+      "signal_score": 0.84,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "tight",
+        "lower bound",
+        "threshold",
+        "optimal"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.3651
+    },
+    {
+      "paper_id": "2612.48678",
+      "title": "Trading magic for measurements in quantum error correction",
+      "authors": [
+        "Zhenhuan Liu",
+        "Boren Gu",
+        "Zi-Wen Liu"
+      ],
+      "domain": "Physical Sciences",
+      "claim_or_lemma": "For any $[\\![n,k,d]\\!]$ stabilizer code, exact recovery at the full correction radius requires $M+T=Ω(d)$, where $M$ and $T$ denote the worst-case counts of binary Pauli measurements and elementary magic gates, respectively.",
+      "implicit_invariant": "The claimed quantum bound, worst-case, lower bound, exact bound holds across non-commuting error channels, finite-size codes, and boundary stabilizer weights.",
+      "suggested_verifier_plugin": "physics_quantum",
+      "testable_edge_case_hint": "Test small qubit/code instances (n <= 16) under adversarial Pauli/correlated noise or degenerate Hamiltonians using exact statevector/GF(2) simulation.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48678",
+      "primary_category": "quant-ph",
+      "published": "2026-12-30T15:40:13Z",
+      "signal_score": 0.72,
+      "matched_signals": [
+        "bound",
+        "worst-case",
+        "lower bound",
+        "exact"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2132
+    },
+    {
+      "paper_id": "2612.48543",
+      "title": "The uniform Turán density of large cliques",
+      "authors": [
+        "Hao Lin",
+        "Wenling Zhou"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "They asked whether this bound is tight for every $t\\ge 4$.",
+      "implicit_invariant": "The claimed lemma, bound, tight, stability theorem holds universally over all boundary parameters without hidden non-degeneracy, parity, or small-n exceptions.",
+      "suggested_verifier_plugin": "math_lean",
+      "testable_edge_case_hint": "Exhaustively test small boundary instances (n = 2..12, degenerate/disconnected graphs, extreme ratios) to hunt for edge-case counterexamples or missing hypotheses, then check in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48543",
+      "primary_category": "math.CO",
+      "published": "2026-12-30T14:37:07Z",
+      "signal_score": 0.7,
+      "matched_signals": [
+        "lemma",
+        "bound",
+        "tight",
+        "stability"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2279
+    },
+    {
+      "paper_id": "2612.48572",
+      "title": "Many Futures, One Fate? Agreement on Boundedness for Nonnegative Integer Matrices",
+      "authors": [
+        "Rui Tang",
+        "Yichi Zhang"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "The lower bound hides one repeatable path among $Θ(n^2)$ candidates.",
+      "implicit_invariant": "The stated bound, tight, lower bound, exact guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48572",
+      "primary_category": "cs.CC",
+      "published": "2026-12-30T14:51:39Z",
+      "signal_score": 0.68,
+      "matched_signals": [
+        "bound",
+        "tight",
+        "lower bound",
+        "exact",
+        "threshold"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.281
+    },
+    {
+      "paper_id": "2612.48880",
+      "title": "Stochastic online sorting on larger arrays",
+      "authors": [
+        "Antoni Buraczewski",
+        "Paweł Gawrychowski"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "For $\\varepsilon=0$, Hermansen [ESA 2026] showed an algorithm with expected cost of $O(\\log n)$, and Hu [SODA 2026] established a lower bound of $Ω(\\log n)$.",
+      "implicit_invariant": "The stated bound, algorithm, upper bound, lower bound guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48880",
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T17:05:56Z",
+      "signal_score": 0.68,
+      "matched_signals": [
+        "bound",
+        "algorithm",
+        "upper bound",
+        "lower bound"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.2165
+    },
+    {
+      "paper_id": "2612.48601",
+      "title": "Optimal Rank and Stability of Random Semidefinite Programs",
+      "authors": [
+        "Hossein Esfandiari",
+        "Mohammad Hajiaghayi"
+      ],
+      "domain": "Formal Sciences",
+      "claim_or_lemma": "A semidefinite relaxation may have an optimal value close to its spectral upper bound while requiring a growing-dimensional Gram representation.",
+      "implicit_invariant": "The stated bound, invariant, upper bound, optimal guarantee holds across all admissible inputs, tie-breaking rules, and carry-in/boundary states without unstated regularity assumptions.",
+      "suggested_verifier_plugin": "cs_algorithms",
+      "testable_edge_case_hint": "Search small finite instances (n <= 8, non-uniform weights, non-synchronous release / carry-in jobs, or adversarial tie-breaking) with a Python/SMT counterexample script and formalize any violation in Lean 4.",
+      "arxiv_url": "https://arxiv.org/abs/2612.48601",
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T15:07:55Z",
+      "signal_score": 0.62,
+      "matched_signals": [
+        "bound",
+        "invariant",
+        "upper bound",
+        "optimal",
+        "stability"
+      ],
+      "extraction_mode": "offline_heuristic",
+      "max_catalog_similarity": 0.1961
+    }
+  ]
+}
